@@ -1,0 +1,13 @@
+{
+    "name": "Heatmap Jhuan V14",
+    "description": "Matriz de Risco / Mapa de Calor - Versão 14. Inclui barra de ferramentas nativa com painel de tutorial persistente. Arquitetura limpa sem sistema de licenças.",
+    "type": "visualization",
+    "version": "14.0.0",
+    "author": "Jhuan",
+    "icon": "table",
+    "preview": "preview.png",
+    "keywords": "qlik-sense, visualization, heatmap, risk, matrix, tutorial, interactive",
+    "dependencies": {
+        "qlik-sense": ">=3.0.x"
+    }
+}

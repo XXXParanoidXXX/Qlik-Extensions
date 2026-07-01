@@ -1,0 +1,13 @@
+{
+    "name": "Gantt 3GP Jhuan V44",
+    "description": "Gantt V44: Motor de cálculo cronológico, suporte a tooltips customizados e controle dinâmico de visibilidade do botão de tutorial.",
+    "type": "visualization",
+    "version": "44.0.0",
+    "icon": "gantt-chart",
+    "author": "Sua Equipe / Jhuan",
+    "homepage": "",
+    "keywords": "qlik-sense, visualization, gantt, v44",
+    "license": "",
+    "repository": "",
+    "dependencies": { "qlik-sense": ">=3.0.x" }
+}
