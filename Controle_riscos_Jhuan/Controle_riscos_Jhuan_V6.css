@@ -1,0 +1,256 @@
+/* CSS */
+/* CSS ESTRUTURAL E DESIGN DO OBJETO BOWTIE V6 */
+.bowtie-v6-container {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    background-color: transparent;
+    box-sizing: border-box;
+}
+
+/* NOVO DECK - TOOLBAR SUPERIOR FIXA DO GRÁFICO */
+.bowtie-v6-toolbar {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    padding: 10px 15px;
+    background-color: #fafbfc;
+    border-bottom: 1px solid #e1e4e6;
+    z-index: 10;
+    box-sizing: border-box;
+}
+
+/* BOTÃO ESTILIZADO DO TUTORIAL */
+.v6-tutorial-btn {
+    background-color: #2c3e50;
+    color: #ffffff;
+    border: none;
+    padding: 7px 14px;
+    font-size: 12px;
+    font-weight: 600;
+    border-radius: 4px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    transition: background-color 0.2s, transform 0.1s;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.v6-tutorial-btn:hover {
+    background-color: #34495e;
+}
+
+.v6-tutorial-btn:active {
+    transform: scale(0.98);
+}
+
+.v6-icon-book {
+    font-size: 13px;
+}
+
+/* NOVA ÁREA DE SCROLL INDEPENDENTE PARA A MALHA */
+.bowtie-v6-content-area {
+    position: relative;
+    width: 100%;
+    flex: 1;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+.bowtie-v6-canvas {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+    pointer-events: none;
+}
+
+.bowtie-v6-wrapper {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    z-index: 2;
+    gap: 50px;
+    padding: 20px 0;
+}
+
+/* Bloco que isola cada grupo de risco e seus fluxos correspondentes */
+.v6-risk-group-block {
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+}
+
+/* Sub-colunas internas de cada grupo */
+.v6-side-column {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 25px;
+    flex: 1;
+}
+
+.v6-side-column.left { align-items: flex-end; padding-right: 30px; }
+.v6-side-column.center { align-items: center; flex: 0 0 280px; }
+.v6-side-column.right { align-items: flex-start; padding-left: 30px; }
+
+/* Linhas Horizontais de Fluxo */
+.v6-flow-row { 
+    display: flex; 
+    align-items: center; 
+    gap: 30px; 
+}
+
+/* Elemento base dos cards */
+.v6-node-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    cursor: pointer;
+    transition: transform 0.2s, filter 0.2s;
+    filter: drop-shadow(0 2px 4px rgba(0,0,0,0.06));
+}
+
+.v6-node-container:hover {
+    transform: translateY(-2px);
+    filter: drop-shadow(0 4px 10px rgba(0,0,0,0.12));
+}
+
+/* Etiquetas superiores estilizadas */
+.v6-node-tag {
+    font-weight: bold;
+    text-transform: uppercase;
+    padding: 3px 10px;
+    border-radius: 4px 4px 0 0;
+    letter-spacing: 0.6px;
+    width: fit-content;
+    margin-bottom: -1px;
+    z-index: 2;
+}
+
+/* Corpo do card de texto */
+.v6-node-content {
+    padding: 12px 16px;
+    border-radius: 0 6px 6px 6px;
+    text-align: center;
+    min-width: 145px;
+    max-width: 220px;
+    border: 1px solid #e1e4e6;
+    line-height: 1.4;
+    z-index: 1;
+}
+
+/* Círculo Centralizado do Risco */
+.v6-topevent-circle {
+    width: 170px;
+    height: 170px;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+    font-weight: 600;
+    line-height: 1.3;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+    box-sizing: border-box;
+}
+
+/* Mensagem de estado inicial ou alertas */
+.v6-empty-state {
+    color: #7f8c8d;
+    font-style: italic;
+    border: 2px dashed #bdc3c7;
+    padding: 30px 50px;
+    border-radius: 8px;
+    background: #fafbfc;
+    margin: 20px auto;
+    width: calc(100% - 40px);
+    text-align: center;
+    box-sizing: border-box;
+}
+
+/* INTERFACE DO MODAL DE DOCUMENTAÇÃO/TUTORIAL V6 */
+.v6-tutorial-modal {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(44, 62, 80, 0.6);
+    z-index: 999;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.v6-tutorial-modal-content {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 650px;
+    max-height: 85%;
+    border-radius: 8px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+    padding: 30px;
+    position: relative;
+    overflow-y: auto;
+    box-sizing: border-box;
+    animation: fadeInV6Grid 0.25s ease-out;
+}
+
+.v6-tutorial-modal-close {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    font-size: 28px;
+    font-weight: bold;
+    color: #95a5a6;
+    cursor: pointer;
+    transition: color 0.15s;
+}
+
+.v6-tutorial-modal-close:hover {
+    color: #2c3e50;
+}
+
+/* Estilização interna dos textos do modal */
+.v6-tutorial-modal-content h2 {
+    margin-top: 0;
+    color: #2c3e50;
+    font-size: 18px;
+    border-bottom: 2px solid #ecf0f1;
+    padding-bottom: 10px;
+}
+
+.v6-tutorial-modal-content h3 {
+    color: #34495e;
+    font-size: 14px;
+    margin-top: 20px;
+    margin-bottom: 8px;
+}
+
+.v6-tutorial-modal-content p, .v6-tutorial-modal-content li {
+    color: #555555;
+    font-size: 12.5px;
+    line-height: 1.6;
+}
+
+.v6-tutorial-modal-content ul {
+    padding-left: 20px;
+    margin-top: 5px;
+}
+
+@keyframes fadeInV6Grid {
+    from { opacity: 0; transform: scale(0.96); }
+    to { opacity: 1; transform: scale(1); }
+}

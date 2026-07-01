@@ -1,0 +1,11 @@
+{
+  "name": "Controle riscos Jhuan_V6",
+  "description": "BowTie V5: Suporte a múltiplos riscos simultâneos, fluxo horizontal contínuo e customização total.",
+  "type": "visualization",
+  "version": "6.0.0",
+  "icon": "extension",
+  "author": "Jhuan",
+  "keywords": "qlik-sense, bowtie, risk, multi-risk, management, v5",
+  "license": "MIT",
+  "dependencies": { "qlik-sense": ">=3.0.x" }
+}
