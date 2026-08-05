@@ -1,0 +1,13 @@
+{
+    "name": "Gantt 3GP Jhuan V50",
+    "description": "Gantt V50: Extensão customizada sanitizada contra XSS e injeções de DOM (validação de cores por allowlist, restrição de espessuras, tooltip seguro e exportação higienizada), mantendo edição dinâmica interativa, dependências e hierarquia.",
+    "type": "visualization",
+    "version": "50.0.0",
+    "icon": "gantt-chart",
+    "author": "Jhuan",
+    "homepage": "",
+    "keywords": "qlik-sense, visualization, gantt, v50",
+    "license": "",
+    "repository": "",
+    "dependencies": { "qlik-sense": ">=3.0.x" }
+}

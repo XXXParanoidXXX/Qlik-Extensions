@@ -1,5 +1,5 @@
 /**
- * Arquivo do Painel de Configurações / Propriedades do Qlik Sense (V48)
+ * Arquivo do Painel de Configurações / Propriedades do Qlik Sense (V50)
  */
 define([], function () {
     return {
@@ -37,6 +37,12 @@ define([], function () {
                                 type: "boolean",
                                 label: "Exibir Botão de Tutorial Informativo",
                                 defaultValue: false
+                            },
+                            enableEditing: {
+                                ref: "props.enableEditing",
+                                type: "boolean",
+                                label: "Ativar Edição Dinâmica Interativa (Arrastar/Modal)",
+                                defaultValue: true
                             },
                             defaultZoom: {
                                 ref: "props.defaultZoom",

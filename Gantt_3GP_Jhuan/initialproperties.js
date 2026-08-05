@@ -1,5 +1,5 @@
 /**
- * Arquivo de Inicialização de Propriedades Padrão da Extensão (V48)
+ * Arquivo de Inicialização de Propriedades Padrão da Extensão (V50)
  */
 define([], function () {
     return {
@@ -11,6 +11,7 @@ define([], function () {
         props: {
             showToolbar: true,
             showTutorialButton: false,
+            enableEditing: true,
             tooltipTemplate: "<b>{{name}}</b><br/>Início: {{start}}<br/>Fim: {{end}}<br/>Execução Real: {{progress}}%<br/>Esperado: {{expected}}%",
             dashTodayLine: false,
             showExpectedLine: true,
