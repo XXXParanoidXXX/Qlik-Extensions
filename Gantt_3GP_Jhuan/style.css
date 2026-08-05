@@ -1,7 +1,7 @@
-/* CSS */
-/* Folha de Estilo CSS - Especificações Visuais do Gráfico de Gantt Versão 44 */
+/* ==========================================================================
+   Folha de Estilo CSS - Especificações Visuais do Gráfico de Gantt Versão 48
+   ========================================================================== */
 
-/* Container Principal da Extensão: Mantém o layout estruturado em formato Flexbox Vertical */
 .gantt-v44-container {
     display: flex;
     flex-direction: column;
@@ -14,7 +14,7 @@
     position: relative;
 }
 
-/* Barra de Ferramentas Superior: Controla botões de manipulação de zoom e barra de pesquisa */
+/* Barra de Ferramentas e Filtros */
 .gantt-v44-toolbar {
     padding: 8px 12px;
     background: #f8f9fa;
@@ -25,7 +25,6 @@
     z-index: 10;
 }
 
-/* Estilização Geral dos Botões de Controle Contidos na Toolbar */
 .gantt-v44-toolbar button {
     padding: 6px 14px;
     cursor: pointer;
@@ -42,7 +41,6 @@
     border-color: #888; 
 }
 
-/* Botão do Tutorial: Destacado com as cores institucionais azul escuro */
 .gantt-v44-btn-tutorial {
     background-color: #1f4e78 !important;
     color: #ffffff !important;
@@ -53,7 +51,6 @@
     filter: brightness(1.1);
 }
 
-/* Envoltório da Caixa de Busca da Toolbar */
 .gantt-v44-search-wrapper {
     display: flex;
     align-items: center;
@@ -64,7 +61,6 @@
     padding-right: 5px;
 }
 
-/* Input do Campo de Texto para filtragem de tarefas em tempo de execução */
 .gantt-v44-search-input {
     border: none;
     padding: 6px 10px;
@@ -73,7 +69,6 @@
     outline: none;
 }
 
-/* Ícone de lupa da caixa de busca */
 .gantt-v44-search-btn {
     background: none !important;
     border: none !important;
@@ -82,45 +77,59 @@
     cursor: pointer;
 }
 
-/* Divisor Principal de Tela: Separa o Grid entre painel descritivo esquerdo e a linha do tempo direita */
+/* Estrutura Principal dos Painéis */
 .gantt-v44-grid-wrapper { 
     display: flex; 
     flex: 1; 
     overflow: hidden; 
 }
 
-/* Painel Esquerdo: Largura fixa de 440px travada para garantir legibilidade dos nomes das UORGs/Linhas */
+/* Painel Esquerdo */
 .gantt-v44-left-panel {
-    width: 440px; min-width: 440px; max-width: 440px;
-    display: flex; flex-direction: column;
-    border-right: 2px solid #ccc; background: #ffffff; z-index: 5;
+    width: 440px; 
+    min-width: 440px; 
+    max-width: 440px;
+    display: flex; 
+    flex-direction: column;
+    border-right: 2px solid #ccc; 
+    background: #ffffff; 
+    z-index: 5;
 }
 
-/* Célula do Canto Superior Esquerdo: Cabeçalho descritivo fixo alinhado com a linha de datas */
 .gantt-v44-corner {
-    height: 60px; background: #f1f1f1; border-bottom: 2px solid #ccc;
-    box-sizing: border-box; padding: 0 15px; font-weight: bold;
-    display: flex; align-items: center; font-size: 13px;
+    height: 60px; 
+    background: #f1f1f1; 
+    border-bottom: 2px solid #ccc;
+    box-sizing: border-box; 
+    padding: 0 15px; 
+    font-weight: bold;
+    display: flex; 
+    align-items: center; 
+    font-size: 13px;
 }
 
-/* Corpo do painel de tarefas esquerdo: Rolagem vertical sincronizada dinamicamente com o gráfico via JS */
 .gantt-v44-left-body { 
     flex: 1; 
     overflow-y: hidden; 
     background: #fff; 
 }
 
-/* Linhas de tarefas do painel esquerdo: Altura mínima de 38px casada com o lado gráfico */
 .gantt-v44-task-row {
-    min-height: 38px; border-bottom: 1px solid #e5e5e5;
-    display: flex; align-items: center; white-space: normal;
-    word-wrap: break-word; padding: 6px 15px 6px 0; box-sizing: border-box;
-    cursor: pointer; transition: background 0.2s;
+    min-height: 38px; 
+    border-bottom: 1px solid #e5e5e5;
+    display: flex; 
+    align-items: center; 
+    white-space: normal;
+    word-wrap: break-word; 
+    padding: 6px 15px 6px 0; 
+    box-sizing: border-box;
+    cursor: pointer; 
+    transition: background 0.2s;
 }
 .gantt-v44-task-row:hover { background-color: #f0f4f8 !important; }
 .gantt-v44-task-row.odd { background-color: rgba(0, 0, 0, 0.015); }
 
-/* Painel Direito: Linha do tempo dinâmica que renderiza as colunas de calendário e barras operacionais */
+/* Painel Direito */
 .gantt-v44-right-panel { 
     flex: 1; 
     display: flex; 
@@ -129,7 +138,6 @@
     position: relative; 
 }
 
-/* Cabeçalho superior direito: Duas linhas fixas de 30px totalizando a altura padrão de 60px */
 .gantt-v44-header-container { 
     height: 60px; 
     background: #f1f1f1; 
@@ -155,7 +163,6 @@
     white-space: nowrap; 
 }
 
-/* Área de Rolagem do Gráfico: Permite navegação livre em x e em y */
 .gantt-v44-right-body { 
     flex: 1; 
     overflow: auto; 
@@ -166,7 +173,7 @@
     min-height: 100%; 
 }
 
-/* Grid de Fundo do Cronograma: Blocos verticais representando as quebras de períodos */
+/* Grade de Fundo */
 .gantt-v44-global-grid-container { 
     position: absolute; 
     top: 0; 
@@ -183,7 +190,7 @@
     box-sizing: border-box; 
 }
 
-/* Linha Indicadora do Dia de Hoje: Sobreposição vertical em tom avermelhado */
+/* Linha Indicadora de Hoje */
 .gantt-v44-today-line { 
     position: absolute; 
     top: 0; 
@@ -192,7 +199,7 @@
     pointer-events: none; 
 }
 
-/* Linhas horizontais do lado gráfico: Casadas em altura perfeita com o painel de texto esquerdo */
+/* Linhas do Gráfico */
 .gantt-v44-chart-row { 
     min-height: 38px; 
     border-bottom: 1px solid #e5e5e5; 
@@ -206,17 +213,23 @@
 }
 .gantt-v44-chart-row.odd { background-color: rgba(0, 0, 0, 0.015); }
 
-/* Barras Representativas de Atividades (Tasks): Desenho dos retângulos flutuantes */
+/* Barras de Tarefas */
 .gantt-v44-bar {
-    position: absolute; height: 22px;
-    border-radius: 4px; cursor: pointer;
+    position: absolute; 
+    height: 22px;
+    border-radius: 4px; 
+    cursor: pointer;
     box-shadow: 0 1px 3px rgba(0,0,0,0.15);
-    display: flex; align-items: center; color: white; font-size: 10px;
-    z-index: 3; box-sizing: border-box;
+    display: flex; 
+    align-items: center; 
+    color: white; 
+    font-size: 10px;
+    z-index: 3; 
+    box-sizing: border-box;
     transition: transform 0.15s ease-out, box-shadow 0.15s ease-out, filter 0.15s ease-out;
+    overflow: hidden;
 }
 
-/* Efeito de Destaque Tridimensional ao passar o mouse por cima de uma atividade */
 .gantt-v44-bar:hover {
     transform: scale(1.02);
     box-shadow: 0 4px 14px rgba(0,0,0,0.45);
@@ -224,17 +237,16 @@
     z-index: 999;
 }
 
-/* Estilização específica quando a barra representa um agrupador pai */
+/* Barras Pai (Sumárias) */
 .gantt-v44-bar-parent { 
     height: 22px !important; 
     border-radius: 4px !important; 
     overflow: visible !important; 
 }
-/* Detalhes triangulares clássicos nas pontas inferiores de barras agregadoras (mãe) */
 .gantt-v44-parent-tip-left { position: absolute; left: 0; bottom: -6px; width: 0; height: 0; border-style: solid; border-width: 6px 6px 0 0; border-color: transparent transparent transparent transparent; z-index: 4; }
 .gantt-v44-parent-tip-right { position: absolute; right: 0; bottom: -6px; width: 0; height: 0; border-style: solid; border-width: 6px 0 0 6px; border-color: transparent transparent transparent transparent; z-index: 4; }
 
-/* Indicador de Preenchimento Interno: Representa a porcentagem executada (Medida 3) */
+/* Progresso Real */
 .gantt-v44-progress { 
     height: 100%; 
     background-color: rgba(0, 0, 0, 0.25); 
@@ -244,7 +256,18 @@
     z-index: 3; 
     border-radius: 4px 0 0 4px; 
 }
-/* Rótulo numérico contendo a string de percentual dentro da barra */
+
+/* Linha do Progresso Esperado Customizada (V48) */
+.gantt-v44-expected-line {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 0;
+    z-index: 6;
+    pointer-events: none;
+    box-shadow: 0 0 2px rgba(0,0,0,0.5);
+}
+
 .gantt-v44-bar-text { 
     position: absolute; 
     z-index: 5; 
@@ -255,7 +278,6 @@
     pointer-events: none; 
 }
 
-/* Setas Indicadoras de Expansão/Colapso (Ícones ► e ▼) */
 .gantt-v44-arrow { 
     display: inline-block; 
     width: 14px; 
@@ -269,7 +291,7 @@
     user-select: none; 
 }
 
-/* Caixa Flutuante de Informações (Tooltip Geral de Mouseover) */
+/* Tooltip */
 .gantt-v44-tooltip { 
     position: fixed; 
     background: rgba(33, 37, 41, 0.96); 
@@ -284,19 +306,32 @@
     border: 1px solid #4f555c; 
 }
 
-/* Modal de Tutorial Interno: Camada opaca escura de fundo */
+/* Modal do Tutorial */
 .gantt-v44-tutorial-overlay {
-    position: absolute; top: 0; left: 0; width: 100%; height: 100%;
-    background-color: rgba(0,0,0,0.5); z-index: 9999;
-    display: flex; align-items: center; justify-content: center;
-    padding: 20px; box-sizing: border-box;
+    position: absolute; 
+    top: 0; 
+    left: 0; 
+    width: 100%; 
+    height: 100%;
+    background-color: rgba(0,0,0,0.5); 
+    z-index: 9999;
+    display: flex; 
+    align-items: center; 
+    justify-content: center;
+    padding: 20px; 
+    box-sizing: border-box;
 }
 
-/* Caixa Centralizada da Janela de Tutorial */
 .gantt-v44-tutorial-modal {
-    background: #ffffff; border-radius: 8px; width: 100%; max-width: 750px;
-    max-height: 85%; display: flex; flex-direction: column;
-    box-shadow: 0 10px 30px rgba(0,0,0,0.3); overflow: hidden;
+    background: #ffffff; 
+    border-radius: 8px; 
+    width: 100%; 
+    max-width: 750px;
+    max-height: 85%; 
+    display: flex; 
+    flex-direction: column;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3); 
+    overflow: hidden;
     animation: ganttFadeIn 0.2s ease-out;
 }
 
@@ -305,21 +340,22 @@
     to { opacity: 1; transform: scale(1); } 
 }
 
-/* Cabeçalho Interno da Janela Modal */
 .gantt-v44-tutorial-header {
-    background: #f1f1f1; padding: 15px 20px; border-bottom: 2px solid #ccc;
-    display: flex; align-items: center; justify-content: space-between;
+    background: #f1f1f1; 
+    padding: 15px 20px; 
+    border-bottom: 2px solid #ccc;
+    display: flex; 
+    align-items: center; 
+    justify-content: space-between;
 }
 .gantt-v44-tutorial-header h2 { margin: 0; font-size: 16px; color: #1f4e78; font-weight: bold; }
 .gantt-v44-tutorial-close { background: none; border: none; font-size: 24px; cursor: pointer; color: #666; font-weight: bold; line-height: 1; }
 .gantt-v44-tutorial-close:hover { color: #000; }
 
-/* Corpo de Texto Explicativo da Janela Modal */
 .gantt-v44-tutorial-body { padding: 20px; overflow-y: auto; font-size: 13px; line-height: 1.6; color: #444; }
 .gantt-v44-tutorial-body h3 { margin-top: 0; margin-bottom: 8px; font-size: 14px; color: #2f75b5; border-bottom: 1px solid #eee; padding-bottom: 4px; }
 .gantt-v44-tutorial-body p { margin-top: 0; margin-bottom: 15px; }
 
-/* Tabela Matricial de Medidas Interna do Guia de Configuração */
 .gantt-v44-tutorial-table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 12px; }
 .gantt-v44-tutorial-table th, .gantt-v44-tutorial-table td { border: 1px solid #ddd; padding: 8px 10px; text-align: left; }
 .gantt-v44-tutorial-table th { background-color: #f8f9fa; font-weight: bold; color: #333; }
@@ -327,7 +363,7 @@
 .gantt-v44-tutorial-body ul { margin-top: 0; padding-left: 20px; margin-bottom: 15px; }
 .gantt-v44-tutorial-body li { margin-bottom: 6px; }
 
-/* Media Query de Impressão: Regras aplicadas de forma nativa ao disparar a exportação de PDF do Qlik Sense */
+/* Ajustes de Impressão e Exportação */
 @media print {
     html, body { height: auto !important; overflow: visible !important; background: #fff !important; }
     .gantt-v44-toolbar, .gantt-v44-tutorial-overlay { display: none !important; }

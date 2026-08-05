@@ -1,0 +1,13 @@
+{
+    "name": "Gantt 3GP Jhuan V48",
+    "description": "Gantt V48: Extensão customizada com correção de exibição nos limites 0% e 100% da linha esperada, suporte total a dependências dinâmicas e ordenação hierárquica.",
+    "type": "visualization",
+    "version": "48.0.0",
+    "icon": "gantt-chart",
+    "author": "Jhuan",
+    "homepage": "",
+    "keywords": "qlik-sense, visualization, gantt, v48",
+    "license": "",
+    "repository": "",
+    "dependencies": { "qlik-sense": ">=3.0.x" }
+}
