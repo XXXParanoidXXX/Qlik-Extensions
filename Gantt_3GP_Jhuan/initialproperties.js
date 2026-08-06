@@ -1,5 +1,5 @@
 /**
- * Arquivo de Inicialização de Propriedades Padrão da Extensão (V50)
+ * Arquivo de Inicialização de Propriedades Padrão da Extensão (V51)
  */
 define([], function () {
     return {
@@ -12,6 +12,7 @@ define([], function () {
             showToolbar: true,
             showTutorialButton: false,
             enableEditing: true,
+            showResetButton: true, // Nova propriedade da versão 51
             tooltipTemplate: "<b>{{name}}</b><br/>Início: {{start}}<br/>Fim: {{end}}<br/>Execução Real: {{progress}}%<br/>Esperado: {{expected}}%",
             dashTodayLine: false,
             showExpectedLine: true,

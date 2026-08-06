@@ -1,6 +1,6 @@
-/* Folha de Estilo CSS - Especificações Visuais do Gráfico de Gantt Versão 50 */
+/* Folha de Estilo CSS - Especificações Visuais do Gráfico de Gantt Versão 51 */
 
-.gantt-v50-container {
+.gantt-v51-container {
     display: flex;
     flex-direction: column;
     height: 100%;
@@ -14,7 +14,7 @@
 }
 
 /* Barra de Ferramentas e Filtros */
-.gantt-v50-toolbar {
+.gantt-v51-toolbar {
     padding: 8px 12px;
     background: #f8f9fa;
     border-bottom: 1px solid #dcdcdc;
@@ -24,7 +24,7 @@
     z-index: 10;
 }
 
-.gantt-v50-toolbar button {
+.gantt-v51-toolbar button, .gantt-v51-toolbar a {
     padding: 6px 14px;
     cursor: pointer;
     background: #ffffff;
@@ -33,24 +33,37 @@
     font-weight: 600;
     font-size: 11px;
     transition: all 0.2s;
+    text-decoration: none;
+    color: #333;
+    display: inline-flex;
+    align-items: center;
 }
 
-.gantt-v50-toolbar button:hover { 
+.gantt-v51-toolbar button:hover, .gantt-v51-toolbar a:hover { 
     background: #f0f0f0; 
     border-color: #888; 
 }
 
-.gantt-v50-btn-tutorial {
+.gantt-v51-btn-tutorial {
     background-color: #1f4e78 !important;
     color: #ffffff !important;
     border-color: #1a4266 !important;
 }
-.gantt-v50-btn-tutorial:hover {
+.gantt-v51-btn-tutorial:hover {
     background-color: #2c6aa3 !important;
     filter: brightness(1.1);
 }
 
-.gantt-v50-search-wrapper {
+.gantt-v51-btn-reset {
+    background-color: #ff9800 !important;
+    color: #fff !important;
+    border-color: #f57c00 !important;
+}
+.gantt-v51-btn-reset:hover {
+    background-color: #fb8c00 !important;
+}
+
+.gantt-v51-search-wrapper {
     display: flex;
     align-items: center;
     background: #fff;
@@ -60,7 +73,7 @@
     padding-right: 5px;
 }
 
-.gantt-v50-search-input {
+.gantt-v51-search-input {
     border: none;
     padding: 6px 10px;
     font-size: 12px;
@@ -68,7 +81,7 @@
     outline: none;
 }
 
-.gantt-v50-search-btn {
+.gantt-v51-search-btn {
     background: none !important;
     border: none !important;
     padding: 4px !important;
@@ -77,14 +90,14 @@
 }
 
 /* Estrutura Principal dos Painéis */
-.gantt-v50-grid-wrapper { 
+.gantt-v51-grid-wrapper { 
     display: flex; 
     flex: 1; 
     overflow: hidden; 
 }
 
 /* Painel Esquerdo */
-.gantt-v50-left-panel {
+.gantt-v51-left-panel {
     width: 440px; 
     min-width: 440px; 
     max-width: 440px;
@@ -95,7 +108,7 @@
     z-index: 5;
 }
 
-.gantt-v50-corner {
+.gantt-v51-corner {
     height: 60px; 
     background: #f1f1f1; 
     border-bottom: 2px solid #ccc;
@@ -107,13 +120,13 @@
     font-size: 13px;
 }
 
-.gantt-v50-left-body { 
+.gantt-v51-left-body { 
     flex: 1; 
     overflow-y: hidden; 
     background: #fff; 
 }
 
-.gantt-v50-task-row {
+.gantt-v51-task-row {
     min-height: 38px; 
     border-bottom: 1px solid #e5e5e5;
     display: flex; 
@@ -125,11 +138,11 @@
     cursor: pointer; 
     transition: background 0.2s;
 }
-.gantt-v50-task-row:hover { background-color: #f0f4f8 !important; }
-.gantt-v50-task-row.odd { background-color: rgba(0, 0, 0, 0.015); }
+.gantt-v51-task-row:hover { background-color: #f0f4f8 !important; }
+.gantt-v51-task-row.odd { background-color: rgba(0, 0, 0, 0.015); }
 
 /* Painel Direito */
-.gantt-v50-right-panel { 
+.gantt-v51-right-panel { 
     flex: 1; 
     display: flex; 
     flex-direction: column; 
@@ -137,7 +150,7 @@
     position: relative; 
 }
 
-.gantt-v50-header-container { 
+.gantt-v51-header-container { 
     height: 60px; 
     background: #f1f1f1; 
     border-bottom: 2px solid #ccc; 
@@ -145,10 +158,10 @@
     width: 100%; 
     position: relative; 
 }
-.gantt-v50-header-row { 
+.gantt-v51-header-row { 
     display: flex; 
 }
-.gantt-v50-header-cell { 
+.gantt-v51-header-cell { 
     border-right: 1px solid #cdcdcd; 
     border-bottom: 1px solid #cdcdcd; 
     text-align: center; 
@@ -162,25 +175,25 @@
     white-space: nowrap; 
 }
 
-.gantt-v50-right-body { 
+.gantt-v51-right-body { 
     flex: 1; 
     overflow: auto; 
     position: relative; 
 }
-.gantt-v50-timeline-wrapper { 
+.gantt-v51-timeline-wrapper { 
     position: relative; 
     min-height: 100%; 
 }
 
 /* Grade de Fundo */
-.gantt-v50-global-grid-container { 
+.gantt-v51-global-grid-container { 
     position: absolute; 
     top: 0; 
     left: 0; 
     pointer-events: none; 
     z-index: 1; 
 }
-.gantt-v50-grid-block { 
+.gantt-v51-grid-block { 
     position: absolute; 
     top: 0; 
     bottom: 0; 
@@ -190,7 +203,7 @@
 }
 
 /* Linha Indicadora de Hoje */
-.gantt-v50-today-line { 
+.gantt-v51-today-line { 
     position: absolute; 
     top: 0; 
     bottom: 0; 
@@ -199,7 +212,7 @@
 }
 
 /* Linhas do Gráfico */
-.gantt-v50-chart-row { 
+.gantt-v51-chart-row { 
     min-height: 38px; 
     border-bottom: 1px solid #e5e5e5; 
     position: relative; 
@@ -210,10 +223,10 @@
     align-items: center; 
     background-color: transparent; 
 }
-.gantt-v50-chart-row.odd { background-color: rgba(0, 0, 0, 0.015); }
+.gantt-v51-chart-row.odd { background-color: rgba(0, 0, 0, 0.015); }
 
 /* Barras de Tarefas */
-.gantt-v50-bar {
+.gantt-v51-bar {
     position: absolute; 
     height: 22px;
     border-radius: 4px; 
@@ -229,14 +242,14 @@
     overflow: visible;
 }
 
-.gantt-v50-bar.is-editable {
+.gantt-v51-bar.is-editable {
     cursor: grab;
 }
-.gantt-v50-bar.is-editable:active {
+.gantt-v51-bar.is-editable:active {
     cursor: grabbing;
 }
 
-.gantt-v50-bar:hover {
+.gantt-v51-bar:hover {
     transform: scale(1.01);
     box-shadow: 0 4px 14px rgba(0,0,0,0.35);
     filter: brightness(1.1);
@@ -244,7 +257,7 @@
 }
 
 /* Alças de Redimensionamento (Handles) */
-.gantt-v50-bar-handle {
+.gantt-v51-bar-handle {
     position: absolute;
     top: 0;
     bottom: 0;
@@ -256,32 +269,32 @@
     transition: opacity 0.2s;
 }
 
-.gantt-v50-bar:hover .gantt-v50-bar-handle {
+.gantt-v51-bar:hover .gantt-v51-bar-handle {
     opacity: 1;
 }
 
-.gantt-v50-bar-handle-left {
+.gantt-v51-bar-handle-left {
     left: 0;
     border-top-left-radius: 4px;
     border-bottom-left-radius: 4px;
 }
 
-.gantt-v50-bar-handle-right {
+.gantt-v51-bar-handle-right {
     right: 0;
     border-top-right-radius: 4px;
     border-bottom-right-radius: 4px;
 }
 
 /* Barras Pai (Sumárias) */
-.gantt-v50-bar-parent { 
+.gantt-v51-bar-parent { 
     height: 22px !important; 
     border-radius: 4px !important; 
 }
-.gantt-v50-parent-tip-left { position: absolute; left: 0; bottom: -6px; width: 0; height: 0; border-style: solid; border-width: 6px 6px 0 0; border-color: transparent transparent transparent transparent; z-index: 4; }
-.gantt-v50-parent-tip-right { position: absolute; right: 0; bottom: -6px; width: 0; height: 0; border-style: solid; border-width: 6px 0 0 6px; border-color: transparent transparent transparent transparent; z-index: 4; }
+.gantt-v51-parent-tip-left { position: absolute; left: 0; bottom: -6px; width: 0; height: 0; border-style: solid; border-width: 6px 6px 0 0; border-color: transparent transparent transparent transparent; z-index: 4; }
+.gantt-v51-parent-tip-right { position: absolute; right: 0; bottom: -6px; width: 0; height: 0; border-style: solid; border-width: 6px 0 0 6px; border-color: transparent transparent transparent transparent; z-index: 4; }
 
 /* Progresso Real */
-.gantt-v50-progress { 
+.gantt-v51-progress { 
     height: 100%; 
     background-color: rgba(0, 0, 0, 0.25); 
     position: absolute; 
@@ -292,8 +305,8 @@
     pointer-events: none;
 }
 
-/* Linha do Progresso Esperado Customizada (V50) */
-.gantt-v50-expected-line {
+/* Linha do Progresso Esperado Customizada (V51) */
+.gantt-v51-expected-line {
     position: absolute;
     top: 0;
     bottom: 0;
@@ -303,7 +316,7 @@
     box-shadow: 0 0 2px rgba(0,0,0,0.5);
 }
 
-.gantt-v50-bar-text { 
+.gantt-v51-bar-text { 
     position: absolute; 
     z-index: 5; 
     left: 8px; 
@@ -313,7 +326,7 @@
     pointer-events: none; 
 }
 
-.gantt-v50-arrow { 
+.gantt-v51-arrow { 
     display: inline-block; 
     width: 14px; 
     height: 14px; 
@@ -327,7 +340,7 @@
 }
 
 /* Tooltip */
-.gantt-v50-tooltip { 
+.gantt-v51-tooltip { 
     position: fixed; 
     background: rgba(33, 37, 41, 0.96); 
     color: #ffffff; 
@@ -342,8 +355,8 @@
 }
 
 /* Modal do Tutorial e Edição Interativa */
-.gantt-v50-tutorial-overlay,
-.gantt-v50-edit-overlay {
+.gantt-v51-tutorial-overlay,
+.gantt-v51-edit-overlay {
     position: absolute; 
     top: 0; 
     left: 0; 
@@ -358,8 +371,8 @@
     box-sizing: border-box;
 }
 
-.gantt-v50-tutorial-modal,
-.gantt-v50-edit-modal {
+.gantt-v51-tutorial-modal,
+.gantt-v51-edit-modal {
     background: #ffffff; 
     border-radius: 8px; 
     width: 100%; 
@@ -377,8 +390,8 @@
     to { opacity: 1; transform: scale(1); } 
 }
 
-.gantt-v50-tutorial-header,
-.gantt-v50-edit-header {
+.gantt-v51-tutorial-header,
+.gantt-v51-edit-header {
     background: #f1f1f1; 
     padding: 15px 20px; 
     border-bottom: 2px solid #ccc;
@@ -386,30 +399,30 @@
     align-items: center; 
     justify-content: space-between;
 }
-.gantt-v50-tutorial-header h2,
-.gantt-v50-edit-header h2 { margin: 0; font-size: 16px; color: #1f4e78; font-weight: bold; }
-.gantt-v50-tutorial-close,
-.gantt-v50-edit-close { background: none; border: none; font-size: 24px; cursor: pointer; color: #666; font-weight: bold; line-height: 1; }
-.gantt-v50-tutorial-close:hover,
-.gantt-v50-edit-close:hover { color: #000; }
+.gantt-v51-tutorial-header h2,
+.gantt-v51-edit-header h2 { margin: 0; font-size: 16px; color: #1f4e78; font-weight: bold; }
+.gantt-v51-tutorial-close,
+.gantt-v51-edit-close { background: none; border: none; font-size: 24px; cursor: pointer; color: #666; font-weight: bold; line-height: 1; }
+.gantt-v51-tutorial-close:hover,
+.gantt-v51-edit-close:hover { color: #000; }
 
-.gantt-v50-tutorial-body,
-.gantt-v50-edit-body { padding: 20px; overflow-y: auto; font-size: 13px; line-height: 1.6; color: #444; }
+.gantt-v51-tutorial-body,
+.gantt-v51-edit-body { padding: 20px; overflow-y: auto; font-size: 13px; line-height: 1.6; color: #444; }
 
-.gantt-v50-form-group {
+.gantt-v51-form-group {
     margin-bottom: 15px;
     display: flex;
     flex-direction: column;
     gap: 5px;
 }
 
-.gantt-v50-form-group label {
+.gantt-v51-form-group label {
     font-weight: 600;
     font-size: 12px;
     color: #333;
 }
 
-.gantt-v50-form-group input {
+.gantt-v51-form-group input {
     padding: 8px 10px;
     border: 1px solid #ccc;
     border-radius: 4px;
@@ -417,12 +430,12 @@
     outline: none;
 }
 
-.gantt-v50-form-group input:focus {
+.gantt-v51-form-group input:focus {
     border-color: #1f4e78;
     box-shadow: 0 0 3px rgba(31,78,120,0.3);
 }
 
-.gantt-v50-edit-footer {
+.gantt-v51-edit-footer {
     padding: 12px 20px;
     background: #f8f9fa;
     border-top: 1px solid #ddd;
@@ -431,7 +444,7 @@
     gap: 10px;
 }
 
-.gantt-v50-btn-primary {
+.gantt-v51-btn-primary {
     background: #1f4e78;
     color: #fff;
     border: 1px solid #173d5e;
@@ -440,9 +453,9 @@
     font-weight: 600;
     cursor: pointer;
 }
-.gantt-v50-btn-primary:hover { background: #28649b; }
+.gantt-v51-btn-primary:hover { background: #28649b; }
 
-.gantt-v50-btn-secondary {
+.gantt-v51-btn-secondary {
     background: #6c757d;
     color: #fff;
     border: 1px solid #5a6268;
@@ -451,26 +464,26 @@
     font-weight: 600;
     cursor: pointer;
 }
-.gantt-v50-btn-secondary:hover { background: #5a6268; }
+.gantt-v51-btn-secondary:hover { background: #5a6268; }
 
-.gantt-v50-tutorial-body h3 { margin-top: 0; margin-bottom: 8px; font-size: 14px; color: #2f75b5; border-bottom: 1px solid #eee; padding-bottom: 4px; }
-.gantt-v50-tutorial-body p { margin-top: 0; margin-bottom: 15px; }
+.gantt-v51-tutorial-body h3 { margin-top: 0; margin-bottom: 8px; font-size: 14px; color: #2f75b5; border-bottom: 1px solid #eee; padding-bottom: 4px; }
+.gantt-v51-tutorial-body p { margin-top: 0; margin-bottom: 15px; }
 
-.gantt-v50-tutorial-table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 12px; }
-.gantt-v50-tutorial-table th, .gantt-v50-tutorial-table td { border: 1px solid #ddd; padding: 8px 10px; text-align: left; }
-.gantt-v50-tutorial-table th { background-color: #f8f9fa; font-weight: bold; color: #333; }
+.gantt-v51-tutorial-table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 12px; }
+.gantt-v51-tutorial-table th, .gantt-v51-tutorial-table td { border: 1px solid #ddd; padding: 8px 10px; text-align: left; }
+.gantt-v51-tutorial-table th { background-color: #f8f9fa; font-weight: bold; color: #333; }
 
-.gantt-v50-tutorial-body ul { margin-top: 0; padding-left: 20px; margin-bottom: 15px; }
-.gantt-v50-tutorial-body li { margin-bottom: 6px; }
+.gantt-v51-tutorial-body ul { margin-top: 0; padding-left: 20px; margin-bottom: 15px; }
+.gantt-v51-tutorial-body li { margin-bottom: 6px; }
 
 /* Ajustes de Impressão e Exportação */
 @media print {
     html, body { height: auto !important; overflow: visible !important; background: #fff !important; }
-    .gantt-v50-toolbar, .gantt-v50-tutorial-overlay, .gantt-v50-edit-overlay { display: none !important; }
-    .gantt-v50-container { height: auto !important; overflow: visible !important; display: block !important; }
-    .gantt-v50-grid-wrapper { height: auto !important; overflow: visible !important; display: flex !important; }
-    .gantt-v50-left-panel, .gantt-v50-right-panel { height: auto !important; overflow: visible !important; }
-    .gantt-v50-left-body, .gantt-v50-right-body { height: auto !important; overflow: visible !important; max-height: none !important; }
-    .gantt-v50-timeline-wrapper { height: auto !important; overflow: visible !important; }
-    .gantt-v50-task-row, .gantt-v50-chart-row { page-break-inside: avoid !important; break-inside: avoid !important; }
+    .gantt-v51-toolbar, .gantt-v51-tutorial-overlay, .gantt-v51-edit-overlay { display: none !important; }
+    .gantt-v51-container { height: auto !important; overflow: visible !important; display: block !important; }
+    .gantt-v51-grid-wrapper { height: auto !important; overflow: visible !important; display: flex !important; }
+    .gantt-v51-left-panel, .gantt-v51-right-panel { height: auto !important; overflow: visible !important; }
+    .gantt-v51-left-body, .gantt-v51-right-body { height: auto !important; overflow: visible !important; max-height: none !important; }
+    .gantt-v51-timeline-wrapper { height: auto !important; overflow: visible !important; }
+    .gantt-v51-task-row, .gantt-v51-chart-row { page-break-inside: avoid !important; break-inside: avoid !important; }
 }

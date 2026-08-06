@@ -1,5 +1,5 @@
 /**
- * Arquivo do Painel de Configurações / Propriedades do Qlik Sense (V50)
+ * Arquivo do Painel de Configurações / Propriedades do Qlik Sense (V51)
  */
 define([], function () {
     return {
@@ -43,6 +43,15 @@ define([], function () {
                                 type: "boolean",
                                 label: "Ativar Edição Dinâmica Interativa (Arrastar/Modal)",
                                 defaultValue: true
+                            },
+                            showResetButton: {
+                                ref: "props.showResetButton",
+                                type: "boolean",
+                                label: "Exibir Botão de Resetar Alterações",
+                                defaultValue: true,
+                                show: function (data) {
+                                    return data.props && data.props.enableEditing !== false;
+                                }
                             },
                             defaultZoom: {
                                 ref: "props.defaultZoom",

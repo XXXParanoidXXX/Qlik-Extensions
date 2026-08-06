@@ -1,0 +1,15 @@
+{
+	"name": "Gantt 3GP Jhuan V52",
+	"description": "Gantt V51: Higienização total e prevenção XSS (sem innerHTML para dados). Criação nativa de DOM, sanitizador estrito para tooltips, validação rígida de cores e espessuras. Novo botão para resetar alterações da edição interativa.",
+	"type": "visualization",
+	"version": "52.0.0",
+	"icon": "gantt-chart",
+	"author": "Jhuan",
+	"homepage": "",
+	"keywords": "qlik-sense, visualization, gantt, v51, secure, dom",
+	"license": "",
+	"repository": "",
+	"dependencies": {
+		"qlik-sense": ">=3.0.x"
+	}
+}
